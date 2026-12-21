@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+cnn_env/
+
+# IDE
+.vscode/
+.idea/
+
+# Training outputs and model weights
+output/models/
+*.npz
+
+# Keep output directory available
+!output/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
